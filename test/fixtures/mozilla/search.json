@@ -1,0 +1,93 @@
+{
+  "version": 14,
+  "engines": [
+    {
+      "id": "google",
+      "_name": "Google",
+      "_isConfigEngine": true,
+      "_metaData": { "order": 1 }
+    },
+    {
+      "id": "8c1a0c5e-0000-4000-8000-000000000001",
+      "_name": "GitHub",
+      "_loadPath": "[user]",
+      "_iconMapObj": null,
+      "_metaData": { "alias": "@gh", "order": 2 },
+      "_urls": [
+        { "params": [], "rels": [], "template": "https://github.com/search?q={searchTerms}" }
+      ],
+      "_filePath": null,
+      "_definedAliases": []
+    },
+    {
+      "id": "8c1a0c5e-0000-4000-8000-000000000002",
+      "_name": "NixOS Packages",
+      "_loadPath": "[user]",
+      "_metaData": { "alias": "np", "order": 3 },
+      "_urls": [
+        { "params": [], "rels": [], "template": "https://search.nixos.org/packages?query={searchTerms}" }
+      ],
+      "_definedAliases": []
+    },
+    {
+      "id": "8c1a0c5e-0000-4000-8000-000000000003",
+      "_name": "Wikipedia (pt)",
+      "_loadPath": "[user]",
+      "_iconMapObj": { "16": "data:image/png;base64,iVBORw0KGgo=" },
+      "_metaData": { "alias": "@wp", "order": 4 },
+      "_urls": [
+        {
+          "template": "https://pt.wikipedia.org/w/index.php",
+          "method": "GET",
+          "params": [ { "name": "search", "value": "{searchTerms}" }, { "name": "ns0", "value": "1" } ],
+          "rels": []
+        },
+        {
+          "template": "https://pt.wikipedia.org/w/api.php?action=opensearch&search={searchTerms}",
+          "type": "application/x-suggestions+json",
+          "params": []
+        }
+      ],
+      "_definedAliases": []
+    },
+    {
+      "id": "8c1a0c5e-0000-4000-8000-000000000004",
+      "_name": "Post Search",
+      "_loadPath": "[user]",
+      "_metaData": { "alias": "@ps" },
+      "_urls": [
+        { "template": "https://post.example/search", "method": "POST", "params": [ { "name": "q", "value": "{searchTerms}" } ] }
+      ]
+    },
+    {
+      "id": "8c1a0c5e-0000-4000-8000-000000000005",
+      "_name": "Defined Alias",
+      "_loadPath": "[user]",
+      "_metaData": {},
+      "_urls": [ { "template": "https://da.example/?q={searchTerms}", "params": [] } ],
+      "_definedAliases": [ "@da" ]
+    },
+    {
+      "id": "policy-Intranet",
+      "_name": "Intranet",
+      "_loadPath": "[policy]",
+      "_metaData": { "alias": "@in" }
+    },
+    {
+      "id": "addon@example.com",
+      "_name": "Addon Engine",
+      "_loadPath": "[addon]addon@example.com",
+      "_metaData": {},
+      "_urls": [ { "template": "https://addon.example/?q={searchTerms}", "params": [] } ]
+    },
+    {
+      "id": "8c1a0c5e-0000-4000-8000-000000000006",
+      "_name": "GitHub",
+      "_loadPath": "[user]",
+      "_metaData": { "alias": "@GH" },
+      "_urls": [ { "template": "https://github.com/search?q={searchTerms}&type=code", "params": [] } ]
+    },
+    "not an engine"
+  ],
+  "metaData": { "useSavedOrder": true, "defaultEngineId": "google", "defaultEngineIdHash": "dGVzdA==" }
+}

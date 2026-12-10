@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Name=Seaman
+GenericName=Search Engine Manager
+GenericName[pt_BR]=Gerenciador de mecanismos de pesquisa
+Comment=Manage custom browser search engines
+Comment[pt_BR]=Gerencie mecanismos de pesquisa personalizados dos navegadores
+Exec=seaman
+Icon=dev.leogouveia.Seaman
+Terminal=false
+Categories=Utility;
+Keywords=search;engine;browser;firefox;zen;alias;keyword;
+Keywords[pt_BR]=pesquisa;busca;mecanismo;navegador;firefox;zen;alias;palavra-chave;
+StartupNotify=true
+StartupWMClass=dev.leogouveia.Seaman

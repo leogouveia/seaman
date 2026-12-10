@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>dev.leogouveia.Seaman</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <name>Seaman</name>
+  <summary>Manage custom browser search engines</summary>
+  <summary xml:lang="pt-BR">Gerencie mecanismos de pesquisa personalizados dos navegadores</summary>
+  <description>
+    <p>
+      Seaman keeps your custom search engines — a name, an alias such as @gh
+      and a search URL — in one place, and moves them between browsers.
+    </p>
+    <p xml:lang="pt-BR">
+      O Seaman guarda seus mecanismos de pesquisa personalizados — um nome, um
+      alias como @gh e uma URL de pesquisa — num só lugar e os leva de um
+      navegador para outro.
+    </p>
+    <ul>
+      <li>Create, edit, search and try search engines</li>
+      <li xml:lang="pt-BR">Crie, edite, procure e teste mecanismos de pesquisa</li>
+      <li>Import the engines you added in Firefox or Zen</li>
+      <li xml:lang="pt-BR">Importe os mecanismos que você adicionou no Firefox ou no Zen</li>
+      <li>Export them as a Firefox enterprise policy</li>
+      <li xml:lang="pt-BR">Exporte-os como uma política corporativa do Firefox</li>
+      <li>Back up and restore your collection</li>
+      <li xml:lang="pt-BR">Faça backup e restaure sua coleção</li>
+    </ul>
+    <p>Seaman works offline and never changes a browser profile.</p>
+    <p xml:lang="pt-BR">O Seaman funciona sem internet e nunca altera um perfil de navegador.</p>
+  </description>
+  <launchable type="desktop-id">dev.leogouveia.Seaman.desktop</launchable>
+  <provides>
+    <binary>seaman</binary>
+  </provides>
+  <categories>
+    <category>Utility</category>
+  </categories>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.0" date="2026-12-10"/>
+  </releases>
+</component>

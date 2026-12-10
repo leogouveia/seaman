@@ -1,0 +1,20 @@
+{
+  "policies": {
+    "SearchEngines": {
+      "Add": [
+        {
+          "Name": "GitHub",
+          "URLTemplate": "https://github.com/search?q={searchTerms}",
+          "Alias": "@gh"
+        },
+        {
+          "Name": "NixOS Packages",
+          "URLTemplate": "https://search.nixos.org/packages?query={searchTerms}",
+          "Alias": "@np",
+          "Description": "Nix package search",
+          "IconURL": "https://search.nixos.org/favicon.png"
+        }
+      ]
+    }
+  }
+}
