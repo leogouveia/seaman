@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- Simplified drawing for 32 px and below: bigger lens, a single wave, no sun. -->
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a6f97"/>
+      <stop offset="1" stop-color="#0b2d4f"/>
+    </linearGradient>
+    <clipPath id="lens">
+      <circle cx="55" cy="55" r="34"/>
+    </clipPath>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#background)"/>
+  <path d="M82 82 L104 104" stroke="#f26b2c" stroke-width="20" stroke-linecap="round"/>
+  <g clip-path="url(#lens)">
+    <rect x="21" y="21" width="68" height="68" fill="#ffe8c7"/>
+    <path d="M21 60 Q38 46 55 60 T89 60 V92 H21 Z" fill="#1a93ad"/>
+  </g>
+  <circle cx="55" cy="55" r="36" fill="none" stroke="#ffffff" stroke-width="12"/>
+</svg>

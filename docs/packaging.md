@@ -8,17 +8,37 @@
 | Executable | `seaman` |
 | Desktop entry | `linux/packaging/dev.leogouveia.Seaman.desktop` |
 | AppStream metadata | `linux/packaging/dev.leogouveia.Seaman.metainfo.xml` |
-| Icon | `linux/packaging/icons/dev.leogouveia.Seaman.svg` (scalable) |
+| Icon | `linux/packaging/icons/dev.leogouveia.Seaman.svg` (scalable) and PNGs in `linux/packaging/icons/hicolor/` |
 
 The desktop entry passes `desktop-file-validate`. `appstreamcli validate`
 still reports the missing homepage URL, developer and project license, which
 have to be filled in before publishing.
 
+## Icons
+
+The sources are the scalable SVG above and `packaging/icon/seaman-small.svg`,
+a simplified drawing used at 32 px and below. All other files are generated
+from them; after changing a source, run:
+
+```sh
+nix shell nixpkgs#librsvg nixpkgs#imagemagick nixpkgs#libicns -c tool/gen_icons.sh
+```
+
+| Platform | Files | Use |
+|---|---|---|
+| Linux | `linux/packaging/icons/` | Installed into the `hicolor` icon theme |
+| Windows | `packaging/windows/app_icon.ico` | Replaces `windows/runner/resources/app_icon.ico` |
+| macOS | `packaging/macos/AppIcon.appiconset/` | Replaces `macos/Runner/Assets.xcassets/AppIcon.appiconset/` |
+| macOS | `packaging/macos/AppIcon.icns` | For bundles assembled without Xcode |
+
+The project has no Windows or macOS runner yet, so those files have not been
+tried in a build.
+
 ## Nix (verified)
 
 `nix/package.nix` builds with nixpkgs' `flutter.buildFlutterApplication`,
 reading `pubspec.lock` directly (`autoPubspecLock`), and installs the desktop
-entry, metadata and icon. The flake exposes it as `packages.<system>.default`:
+entry, metadata and icons. The flake exposes it as `packages.<system>.default`:
 
 ```sh
 nix build .

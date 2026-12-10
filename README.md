@@ -105,7 +105,8 @@ Localized strings live in `lib/l10n/*.arb`; the Dart accessors are generated
 by `flutter gen-l10n` (also run automatically by `flutter pub get` and
 builds). Test fixtures for the Firefox import are regenerated with
 `tool/gen_mozlz4_fixture.py` (inside `nix develop`, which provides
-python-lz4).
+python-lz4). The application icons are regenerated with `tool/gen_icons.sh`
+(see [docs/packaging.md](docs/packaging.md#icons)).
 
 ## Limitations
 

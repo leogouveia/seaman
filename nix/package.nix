@@ -31,6 +31,8 @@ flutter.buildFlutterApplication {
       -t $out/share/metainfo
     install -Dm644 linux/packaging/icons/dev.leogouveia.Seaman.svg \
       -t $out/share/icons/hicolor/scalable/apps
+    mkdir -p $out/share/icons/hicolor
+    cp -r linux/packaging/icons/hicolor/. $out/share/icons/hicolor/
   '';
 
   meta = {
